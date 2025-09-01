@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: "Inter", sans-serif;
+    background-color: bisque;
+}
+
+.container {
+    width: 498px;
+    height: 250px;
+    position: relative;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    background-color: white;
+}
+
+#labl1 {
+    width: 74px;
+    height: 17px;
+    position: absolute;
+    top: 19px;
+    left: 23px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000000;
+}
+
+#input1 {
+    width: 360px;
+    height: 28px;
+    position: absolute;
+    top: 42px;
+    left: 23px;
+    border-radius: 5px;
+    border:1px solid #000000;
+     padding-left: 8px;   
+  padding-top: 5px; 
+}
+
+#input1::placeholder {
+     font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #555555;
+}
+
+#labl2 {
+    width: 74px;
+    height: 17px;
+    position: absolute;
+    top: 89px;
+    left: 23px;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-family: "Inter", sans-serif;
+    font-style: normal;
+}
+
+#input2 {
+    width: 360px;
+    height: 28px;
+    position: absolute;
+    top: 112px;
+    left: 23px;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    padding-left: 8px;
+    padding-top: 5px; 
+}
+
+
+#input2::placeholder {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-family: Inter;
+    color: #555555;
+}
+
+#para2 {
+    width: 83px;
+    height: 15px;
+    position: absolute;
+    top: 162px;
+    left: 23px;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #219F35;
+    font-family: "Inter", sans-serif;
+}
+
+button {
+    width: 128px;
+    height: 27px;
+    border-radius: 5px;
+    position: absolute;
+    top: 199px;
+    left: 23px;
+    border: 1px solid #000000;
+    background: none;
+}
